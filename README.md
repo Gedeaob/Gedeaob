@@ -24,6 +24,7 @@
 ## Portfolio:
 - [Descobrir seu Signo](https://github.com/Gedeaob/Project-Signos)
 - [Gerador de Senhas](https://github.com/Gedeaob/Gerador-de-senha)
+- [Wi-Fi Grátis — Pegadinha do QR Code](https://github.com/Gedeaob/wi-fi-gratis)
 
 <!-- GIF -->
 <p align="left">
